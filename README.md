@@ -1,2 +1,2 @@
-# oasis-infobyte-tributr-page-
+# oasis-infobyte-tribute-page-
 Simple Tribute-page project using HTML, CSS .
